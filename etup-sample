@@ -1,0 +1,46 @@
+[33mcommit 9477e2dcb7eab12b59ddd22df20501a96a28926e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeat/sprint-1-etl[m[33m)[m
+Author: Hang <hangw0501@gmail.com>
+Date:   Tue Dec 8 21:58:04 2026 +0800
+
+    feat(etl): add stooq ingestion, metadata enrichment, and DuckDB warehouse
+
+ etl/fetch_metadata.py                   | 336 [32m+++++++++++++++++++++++++[m
+ etl/ingest_stooq.py                     | 428 [32m++++++++++++++++++++++++++++++++[m
+ tests/fixtures/metadata_sample.json     |  32 [32m+++[m
+ tests/fixtures/stooq_sample/aapl.us.txt | 252 [32m+++++++++++++++++++[m
+ tests/fixtures/stooq_sample/amd.us.txt  | 252 [32m+++++++++++++++++++[m
+ tests/fixtures/stooq_sample/msft.us.txt | 252 [32m+++++++++++++++++++[m
+ tests/fixtures/stooq_sample/nvda.us.txt | 252 [32m+++++++++++++++++++[m
+ tests/fixtures/stooq_sample/tsla.us.txt | 252 [32m+++++++++++++++++++[m
+ tests/test_etl.py                       | 343 [32m+++++++++++++++++++++++++[m
+ 9 files changed, 2399 insertions(+)
+
+[33mcommit 595343fea405616822cff5489332fd0f8d904045[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m
+Author: Hang <hangw0501@gmail.com>
+Date:   Tue Dec 8 19:55:29 2026 +0800
+
+    Updated the README.md
+
+ README.md | 126 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m----[m
+ 1 file changed, 119 insertions(+), 7 deletions(-)
+
+[33mcommit 62e4f06206358e83322dcbb046b879e9bf22ec7f[m
+Author: Hang <hangw0501@gmail.com>
+Date:   Tue Dec 8 19:38:25 2026 +0800
+
+    chore: initialize workspace rules, gitignore, and multi-machine makefile
+
+ .gitignore                 |    24 [32m+[m[31m-[m
+ AGENTS.md                  |    35 [32m+[m[31m-[m
+ Makefile                   |    17 [32m+[m
+ README.md                  |    10 [32m+[m
+ backend/__init__.py        |     0
+ data/raw/.gitkeep          |     0
+ etl/__init__.py            |     0
+ tests/fixtures/aapl.us.txt | 10645 [32m+++++++++++++++++++++++++++++++++++++++++[m
+ tests/fixtures/amd.us.txt  | 11016 [32m+++++++++++++++++++++++++++++++++++++++++++[m
+ tests/fixtures/msft.us.txt | 10262 [32m++++++++++++++++++++++++++++++++++++++++[m
+ tests/fixtures/nvda.us.txt |  7012 [32m+++++++++++++++++++++++++++[m
+ tests/fixtures/tscm.us.txt |   237 [32m+[m
+ tests/fixtures/tsla.us.txt |  4137 [32m++++++++++++++++[m
+ 13 files changed, 43379 insertions(+), 16 deletions(-)

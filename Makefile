@@ -1,11 +1,13 @@
 .PHONY: setup-sample ingest-full run-backend run-frontend test
 
+PYTHON := $(if $(wildcard .venv/Scripts/python.exe),.venv/Scripts/python.exe,$(if $(wildcard .venv/bin/python),.venv/bin/python,python))
+
 setup-sample:
-	python -m etl.ingest_stooq --sample
+	$(PYTHON) -m etl.ingest_stooq --sample
 
 ingest-full:
-	python -m etl.fetch_metadata
-	python -m etl.ingest_stooq --zip data/raw/d_us_txt.zip
+	$(PYTHON) -m etl.fetch_metadata
+	$(PYTHON) -m etl.ingest_stooq --zip data/raw/d_us_txt.zip
 
 run-backend:
 	uvicorn backend.main:app --reload --port 8000
