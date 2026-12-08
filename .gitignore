@@ -1,0 +1,13 @@
+# Raw and processed stock datasets
+data/
+*.zip
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python & Node environments
+.venv/
+__pycache__/
+node_modules/
+frontend/dist/
+.env
