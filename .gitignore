@@ -1,13 +1,25 @@
 # Raw and processed stock datasets
-data/
+data/raw/*
+!data/raw/.gitkeep
+data/*.duckdb
+data/*.duckdb.wal
+data/*.parquet
 *.zip
-*.duckdb
-*.duckdb.wal
-*.parquet
 
-# Python & Node environments
+# Python environments & caches
 .venv/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Node & Frontend build artifacts
 node_modules/
 frontend/dist/
+.vite/
+
+# Environment & IDE local files
 .env
+.env.local
+.DS_Store
