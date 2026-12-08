@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AAPL",
+    "company_name": "Apple Inc.",
+    "sector": "Technology",
+    "shares_outstanding": 15115823000
+  },
+  {
+    "symbol": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "sector": "Technology",
+    "shares_outstanding": 7433000000
+  },
+  {
+    "symbol": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "sector": "Technology",
+    "shares_outstanding": 24500000000
+  },
+  {
+    "symbol": "TSLA",
+    "company_name": "Tesla, Inc.",
+    "sector": "Consumer Discretionary",
+    "shares_outstanding": 3210060000
+  },
+  {
+    "symbol": "AMD",
+    "company_name": "Advanced Micro Devices, Inc.",
+    "sector": "Technology",
+    "shares_outstanding": 1622800000
+  }
+]
